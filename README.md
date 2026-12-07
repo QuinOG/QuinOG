@@ -1,48 +1,73 @@
 <div align="center">
+  <a href="https://quin.dev">
+    <img src="assets/hero.svg" alt="Quinlan Davis — Full-stack developer and UI designer" width="100%" />
+  </a>
 
-# Quinlan Davis
+  <br /><br />
 
-**Full-stack web and software developer building browser games, inventory systems, and Python automation tools.**
+  <a href="https://quin.dev">
+    <img src="https://img.shields.io/badge/Portfolio-quin.dev-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio quin.dev" />
+  </a>
+  <a href="https://linkedin.com/in/quinlan-davis-783065268/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/QuinOG?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-QuinOG-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=QuinOG&style=for-the-badge&color=0d9488&label=VIEWS" alt="Profile views" />
+</div>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-quin.dev-2563EB?style=flat-square&logo=vercel&logoColor=white)](https://quin.dev)
-[![GitHub](https://img.shields.io/badge/GitHub-QuinOG-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/QuinOG)
-![Profile views](https://visitcount.itsvg.in/api?id=QuinOG&icon=0&color=0)
+<br />
+
+I build full-stack web applications with React, TypeScript, Node.js, and Postgres, along with Python automation tools and browser games.
+
+## Selected work
+
+<div align="center">
+  <a href="https://github.com/QuinOG/ClickAway">
+    <img src="assets/card-clickaway.svg" alt="ClickAway" width="49%" />
+  </a>
+  <a href="https://github.com/QuinOG/eBayArbitrage">
+    <img src="assets/card-ebayarbitrage.svg" alt="eBay Arbitrage" width="49%" />
+  </a>
+  <br />
+  <a href="https://github.com/QuinOG/net-study">
+    <img src="assets/card-netstudy.svg" alt="Net Study" width="49%" />
+  </a>
+  <a href="https://github.com/QuinOG/ClickAway-Incremental">
+    <img src="assets/card-sparechange.svg" alt="Spare Change" width="49%" />
+  </a>
+</div>
+
+## Live telemetry
+
+<div align="center">
+  <img src="assets/telemetry.svg" alt="GitHub telemetry and language breakdown" width="100%" />
+  <br />
+  <img src="assets/activity.svg" alt="52-week contribution matrix" width="100%" />
+</div>
+
+## Core stack
+
+<div align="center">
+
+![TypeScript](https://img.shields.io/badge/TypeScript-0b1020?style=flat-square&logo=typescript&logoColor=60a5fa)
+![JavaScript](https://img.shields.io/badge/JavaScript-0b1020?style=flat-square&logo=javascript&logoColor=facc15)
+![Python](https://img.shields.io/badge/Python-0b1020?style=flat-square&logo=python&logoColor=60a5fa)
+![React](https://img.shields.io/badge/React_19-0b1020?style=flat-square&logo=react&logoColor=5eead4)
+![Vite](https://img.shields.io/badge/Vite-0b1020?style=flat-square&logo=vite&logoColor=a78bfa)
+![Node.js](https://img.shields.io/badge/Node.js-0b1020?style=flat-square&logo=node.js&logoColor=5eead4)
+![Express](https://img.shields.io/badge/Express-0b1020?style=flat-square&logo=express&logoColor=f5f7ff)
+![Flask](https://img.shields.io/badge/Flask-0b1020?style=flat-square&logo=flask&logoColor=f5f7ff)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0b1020?style=flat-square&logo=postgresql&logoColor=60a5fa)
+![Supabase](https://img.shields.io/badge/Supabase-0b1020?style=flat-square&logo=supabase&logoColor=5eead4)
+![MongoDB](https://img.shields.io/badge/MongoDB-0b1020?style=flat-square&logo=mongodb&logoColor=5eead4)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0b1020?style=flat-square&logo=tailwindcss&logoColor=5eead4)
 
 </div>
 
----
-
-I build full-stack web apps with React, TypeScript, Node.js, and Postgres, alongside Python utilities for market scanning and desktop workflows.
-
-## Selected projects
-
-| Project | Stack | What it does |
-| --- | --- | --- |
-| [ClickAway](https://github.com/QuinOG/ClickAway) | React 19, Express 5, Supabase Postgres | Competitive browser reaction game with Practice, Casual, and Ranked modes, Armory loadouts, duels, cosmetics, and leaderboards. |
-| [ClickAway-Incremental](https://github.com/QuinOG/ClickAway-Incremental) | React 19, Express 5, Vite 7 | Fork of ClickAway adding Spare Change (`/couch`), a deterministic incremental game with glints, combos, offline catch-up, and district prestige. |
-| [eBayArbitrage](https://github.com/QuinOG/eBayArbitrage) | Python, Flask, eBay Browse API | Scans US eBay PC component listings, extracts hardware models, and ranks profit margins against local median sold prices. |
-| [net-study](https://github.com/QuinOG/net-study) | React 19, Express, MongoDB | Interactive networking study platform with 8 games, Markdown learning modules, XP progression, and leaderboards. |
-| [ReservationSystem](https://github.com/QuinOG/ReservationSystem) | Python, Tkinter, SQLite | Desktop appointment manager with business-hour validation and overlap detection. |
-
-## Tech stack
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-## GitHub stats
+<br />
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=QuinOG&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="QuinOG GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=QuinOG&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="QuinOG top languages" height="165" />
-  <br />
-  <img src="https://nirzak-streak-stats.vercel.app/?user=QuinOG&theme=dark&hide_border=false" alt="QuinOG streak stats" height="165" />
+  <img src="assets/footer.svg" alt="Quinlan Davis footer" width="100%" />
 </div>
