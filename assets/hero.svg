@@ -1,0 +1,174 @@
+<svg width="850" height="240" viewBox="0 0 850 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Quinlan Davis — Full-stack developer and UI designer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="850" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020308" />
+      <stop offset="55%" stop-color="#070a15" />
+      <stop offset="100%" stop-color="#04060f" />
+    </linearGradient>
+
+    <radialGradient id="nebulaViolet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(690 95) rotate(135) scale(290 175)">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#6d28d9" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#020308" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="nebulaTeal" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 215) rotate(-18) scale(280 120)">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.18" />
+      <stop offset="60%" stop-color="#60a5fa" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#020308" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="titleGrad" x1="44" y1="90" x2="420" y2="145" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="68%" stop-color="#e9e4ff" />
+      <stop offset="100%" stop-color="#a78bfa" />
+    </linearGradient>
+
+    <linearGradient id="topAccent" x1="0" y1="0" x2="850" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0" />
+      <stop offset="28%" stop-color="#a78bfa" stop-opacity="0.85" />
+      <stop offset="65%" stop-color="#5eead4" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="meteorGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0" />
+      <stop offset="100%" stop-color="#f5f7ff" stop-opacity="0.95" />
+    </linearGradient>
+
+    <clipPath id="clipCard">
+      <rect width="850" height="240" rx="18" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .font-sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+    @keyframes twinkleA {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes twinkleB {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 0.2; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+    @keyframes orbitSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes orbitSpinRev {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes meteor {
+      0% { transform: translate(0px, 0px); opacity: 0; }
+      6% { opacity: 1; }
+      22% { transform: translate(190px, 68px); opacity: 0; }
+      100% { transform: translate(190px, 68px); opacity: 0; }
+    }
+
+    .star-a { animation: twinkleA 4.2s ease-in-out infinite; }
+    .star-b { animation: twinkleB 5.6s ease-in-out infinite; }
+    .star-c { animation: twinkleA 3.1s ease-in-out infinite 1.1s; }
+    .live-dot { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.4s ease-in-out infinite; }
+    .orbit-outer { transform-origin: 705px 122px; animation: orbitSpin 36s linear infinite; }
+    .orbit-inner { transform-origin: 705px 122px; animation: orbitSpinRev 22s linear infinite; }
+    .meteor-line { animation: meteor 8.5s ease-out infinite 1.5s; }
+  </style>
+
+  <g clip-path="url(#clipCard)">
+    <!-- Base & Nebulae -->
+    <rect width="850" height="240" fill="url(#bgGrad)" />
+    <rect width="850" height="240" fill="url(#nebulaViolet)" />
+    <rect width="850" height="240" fill="url(#nebulaTeal)" />
+
+    <!-- Subtle perspective grid lines -->
+    <g stroke="#ffffff" stroke-opacity="0.035" stroke-width="1">
+      <line x1="0" y1="60" x2="850" y2="60" />
+      <line x1="0" y1="120" x2="850" y2="120" />
+      <line x1="0" y1="180" x2="850" y2="180" />
+      <line x1="170" y1="0" x2="170" y2="240" />
+      <line x1="340" y1="0" x2="340" y2="240" />
+      <line x1="510" y1="0" x2="510" y2="240" />
+      <line x1="680" y1="0" x2="680" y2="240" />
+    </g>
+
+    <!-- Starfield -->
+    <g fill="#f5f7ff">
+      <circle class="star-a" cx="88" cy="34" r="1.1" />
+      <circle class="star-b" cx="192" cy="52" r="0.9" />
+      <circle class="star-c" cx="298" cy="28" r="1.3" fill="#a78bfa" />
+      <circle class="star-a" cx="410" cy="44" r="0.8" />
+      <circle class="star-b" cx="486" cy="26" r="1.2" fill="#5eead4" />
+      <circle class="star-c" cx="564" cy="58" r="1.0" />
+      <circle class="star-a" cx="622" cy="30" r="1.1" />
+      <circle class="star-b" cx="786" cy="38" r="1.4" fill="#60a5fa" />
+      <circle class="star-c" cx="818" cy="86" r="0.9" />
+      <circle class="star-a" cx="536" cy="196" r="1.1" />
+      <circle class="star-b" cx="614" cy="212" r="1.0" fill="#a78bfa" />
+      <circle class="star-c" cx="798" cy="204" r="1.2" />
+      <circle class="star-a" cx="452" cy="208" r="0.9" fill="#5eead4" />
+      <circle class="star-b" cx="352" cy="198" r="0.8" />
+      <circle class="star-c" cx="52" cy="192" r="1.0" />
+    </g>
+
+    <!-- Shooting star -->
+    <g class="meteor-line" opacity="0">
+      <line x1="360" y1="22" x2="432" y2="48" stroke="url(#meteorGrad)" stroke-width="1.6" stroke-linecap="round" />
+      <circle cx="432" cy="48" r="1.8" fill="#ffffff" />
+    </g>
+
+    <!-- Right-side orbital emblem -->
+    <g>
+      <circle cx="705" cy="122" r="88" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1" stroke-dasharray="3 5" />
+      <circle cx="705" cy="122" r="58" stroke="#a78bfa" stroke-opacity="0.22" stroke-width="1" />
+      <circle cx="705" cy="122" r="30" stroke="#5eead4" stroke-opacity="0.28" stroke-width="1" />
+      <circle cx="705" cy="122" r="11" fill="#0a0d17" stroke="#a78bfa" stroke-width="1.6" />
+      <circle cx="705" cy="122" r="4" fill="#5eead4" />
+
+      <g class="orbit-outer">
+        <circle cx="793" cy="122" r="4.2" fill="#a78bfa" />
+        <circle cx="793" cy="122" r="8" fill="#a78bfa" fill-opacity="0.2" />
+      </g>
+      <g class="orbit-inner">
+        <circle cx="705" cy="64" r="3.4" fill="#5eead4" />
+        <circle cx="705" cy="64" r="7" fill="#5eead4" fill-opacity="0.22" />
+      </g>
+      <text x="705" y="176" text-anchor="middle" class="font-mono" font-size="9.5" letter-spacing="1.6" fill="#7b859d">QUIN.DEV // ORBIT</text>
+    </g>
+
+    <!-- Top glowing hairline -->
+    <rect x="0" y="0" width="850" height="2" fill="url(#topAccent)" />
+
+    <!-- Status pill -->
+    <g transform="translate(44, 38)">
+      <rect width="318" height="26" rx="13" fill="#0a0d17" fill-opacity="0.86" stroke="#ffffff" stroke-opacity="0.12" />
+      <circle class="live-dot" cx="16" cy="13" r="4" fill="#5eead4" />
+      <text x="29" y="16.5" class="font-mono" font-size="10.5" letter-spacing="1.1" fill="#bac3d6">FULL-STACK · UI DESIGN · IT SECURITY</text>
+    </g>
+
+    <!-- Main headline -->
+    <text x="44" y="116" class="font-sans" font-size="44" font-weight="800" letter-spacing="-1.1" fill="url(#titleGrad)">Quinlan Davis</text>
+
+    <!-- Positioning statement -->
+    <text x="44" y="148" class="font-sans" font-size="15.5" font-weight="400" fill="#bac3d6">Full-stack developer and UI designer building browser games,</text>
+    <text x="44" y="170" class="font-sans" font-size="15.5" font-weight="400" fill="#bac3d6">inventory systems, and Python automation tools.</text>
+
+    <!-- Bottom metadata pills -->
+    <g transform="translate(44, 194)">
+      <text x="0" y="14" class="font-mono" font-size="11.5" fill="#5eead4">quin.dev</text>
+      <text x="68" y="14" class="font-mono" font-size="11.5" fill="#475569">/</text>
+      <text x="84" y="14" class="font-mono" font-size="11.5" fill="#a78bfa">@QuinOG</text>
+      <text x="148" y="14" class="font-mono" font-size="11.5" fill="#475569">/</text>
+      <text x="164" y="14" class="font-mono" font-size="11.5" fill="#7b859d">React · TypeScript · Node.js · Python</text>
+    </g>
+
+    <!-- Outer border -->
+    <rect x="0.5" y="0.5" width="849" height="239" rx="17.5" stroke="#ffffff" stroke-opacity="0.11" />
+  </g>
+</svg>
