@@ -1,11 +1,11 @@
 <div align="center">
-  <a href="https://quin.dev">
+  <a href="https://quinog.dev">
     <img src="assets/hero.svg" alt="Quinlan Davis" width="100%" />
   </a>
 
   <br /><br />
 
-  <a href="https://quin.dev">
+  <a href="https://quinog.dev">
     <img src="https://img.shields.io/badge/Portfolio-quin.dev-0b1020?style=flat-square&labelColor=050814&color=7c3aed" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/quinlan-davis-783065268/">
