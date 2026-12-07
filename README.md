@@ -6,7 +6,7 @@
   <br /><br />
 
   <a href="https://quinog.dev">
-    <img src="https://img.shields.io/badge/Portfolio-quin.dev-0b1020?style=flat-square&labelColor=050814&color=7c3aed" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-quinog.dev-0b1020?style=flat-square&labelColor=050814&color=7c3aed" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/quinlan-davis-783065268/">
     <img src="https://img.shields.io/badge/LinkedIn-Quinlan_Davis-0b1020?style=flat-square&labelColor=050814&color=1e293b" alt="LinkedIn" />
