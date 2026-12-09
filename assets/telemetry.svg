@@ -22,15 +22,15 @@
   <text x="36" y="34" class="mono" font-size="10.5" letter-spacing="1.2" fill="#94a3b8">ACTIVITY</text>
   
   <g transform="translate(36, 70)">
-    <text x="0" y="0" class="sans" font-size="24" font-weight="600" letter-spacing="-0.5" fill="#f8fafc">1,316</text>
+    <text x="0" y="0" class="sans" font-size="24" font-weight="600" letter-spacing="-0.5" fill="#f8fafc">1,381</text>
     <text x="0" y="18" class="sans" font-size="11.5" fill="#64748b">Contributions (12m)</text>
   </g>
   <g transform="translate(221, 70)">
-    <text x="0" y="0" class="sans" font-size="24" font-weight="600" letter-spacing="-0.5" fill="#f8fafc">1,261</text>
+    <text x="0" y="0" class="sans" font-size="24" font-weight="600" letter-spacing="-0.5" fill="#f8fafc">1,320</text>
     <text x="0" y="18" class="sans" font-size="11.5" fill="#64748b">Commits (12m)</text>
   </g>
   <g transform="translate(36, 126)">
-    <text x="0" y="0" class="sans" font-size="24" font-weight="600" letter-spacing="-0.5" fill="#f8fafc">52</text>
+    <text x="0" y="0" class="sans" font-size="24" font-weight="600" letter-spacing="-0.5" fill="#f8fafc">58</text>
     <text x="0" y="18" class="sans" font-size="11.5" fill="#64748b">Pull requests</text>
   </g>
   <g transform="translate(221, 126)">
@@ -42,7 +42,7 @@
 
   <g transform="translate(446, 52)" clip-path="url(#barClip)">
     <rect width="368" height="7" fill="#111827" />
-    <rect x="0.0" y="0" width="231.2" height="7" fill="#a78bfa" /><rect x="231.2" y="0" width="81.8" height="7" fill="#7c3aed" /><rect x="313.0" y="0" width="49.3" height="7" fill="#c4b5fd" /><rect x="362.3" y="0" width="5.1" height="7" fill="#5b21b6" /><rect x="367.4" y="0" width="4.0" height="7" fill="#ddd6fe" />
+    <rect x="0.0" y="0" width="231.0" height="7" fill="#a78bfa" /><rect x="231.0" y="0" width="82.8" height="7" fill="#7c3aed" /><rect x="313.8" y="0" width="47.8" height="7" fill="#c4b5fd" /><rect x="361.7" y="0" width="5.8" height="7" fill="#5b21b6" /><rect x="367.5" y="0" width="4.0" height="7" fill="#ddd6fe" />
   </g>
 
   
@@ -54,21 +54,21 @@
   <g transform="translate(636, 84)">
     <circle cx="4" cy="4" r="3.5" fill="#7c3aed" />
     <text x="15" y="8" class="sans" font-size="12.5" font-weight="500" fill="#cbd5e1">JavaScript</text>
-    <text x="172" y="8" text-anchor="end" class="mono" font-size="11.5" fill="#64748b">22.2%</text>
+    <text x="172" y="8" text-anchor="end" class="mono" font-size="11.5" fill="#64748b">22.5%</text>
   </g>
   <g transform="translate(446, 112)">
     <circle cx="4" cy="4" r="3.5" fill="#c4b5fd" />
     <text x="15" y="8" class="sans" font-size="12.5" font-weight="500" fill="#cbd5e1">CSS</text>
-    <text x="172" y="8" text-anchor="end" class="mono" font-size="11.5" fill="#64748b">13.4%</text>
+    <text x="172" y="8" text-anchor="end" class="mono" font-size="11.5" fill="#64748b">13.0%</text>
   </g>
   <g transform="translate(636, 112)">
     <circle cx="4" cy="4" r="3.5" fill="#5b21b6" />
     <text x="15" y="8" class="sans" font-size="12.5" font-weight="500" fill="#cbd5e1">HTML</text>
-    <text x="172" y="8" text-anchor="end" class="mono" font-size="11.5" fill="#64748b">1.4%</text>
+    <text x="172" y="8" text-anchor="end" class="mono" font-size="11.5" fill="#64748b">1.6%</text>
   </g>
   <g transform="translate(446, 140)">
     <circle cx="4" cy="4" r="3.5" fill="#ddd6fe" />
     <text x="15" y="8" class="sans" font-size="12.5" font-weight="500" fill="#cbd5e1">PowerShell</text>
-    <text x="172" y="8" text-anchor="end" class="mono" font-size="11.5" fill="#64748b">0.2%</text>
+    <text x="172" y="8" text-anchor="end" class="mono" font-size="11.5" fill="#64748b">0.1%</text>
   </g>
 </svg>
