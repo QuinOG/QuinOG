@@ -22,11 +22,11 @@
   <text x="36" y="34" class="mono" font-size="10.5" letter-spacing="1.2" fill="#94a3b8">ACTIVITY</text>
   
   <g transform="translate(36, 70)">
-    <text x="0" y="0" class="sans" font-size="24" font-weight="600" letter-spacing="-0.5" fill="#f8fafc">1,381</text>
+    <text x="0" y="0" class="sans" font-size="24" font-weight="600" letter-spacing="-0.5" fill="#f8fafc">1,427</text>
     <text x="0" y="18" class="sans" font-size="11.5" fill="#64748b">Contributions (12m)</text>
   </g>
   <g transform="translate(221, 70)">
-    <text x="0" y="0" class="sans" font-size="24" font-weight="600" letter-spacing="-0.5" fill="#f8fafc">1,320</text>
+    <text x="0" y="0" class="sans" font-size="24" font-weight="600" letter-spacing="-0.5" fill="#f8fafc">1,366</text>
     <text x="0" y="18" class="sans" font-size="11.5" fill="#64748b">Commits (12m)</text>
   </g>
   <g transform="translate(36, 126)">
