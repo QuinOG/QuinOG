@@ -14,6 +14,18 @@
   <img src="https://komarev.com/ghpvc/?username=QuinOG&style=flat-square&color=1e293b&label=Views" alt="Profile views" />
 </div>
 
+## What I build
+
+I'm Quinlan Davis, a full-stack developer and shop supervisor in Gainesville, Florida. I use inventory counts to plan production and lead a three-person crew. I also build tools for pricing used hardware and learning networking.
+
+I earned an A.S. in IT Security and am pursuing a BAS in Information Systems Technology at Santa Fe College.
+
+| Project | What you can try | Code |
+| --- | --- | --- |
+| [NetQuest](https://netquest-quinog.vercel.app/) | Practice subnetting as a guest or choose from eight networking games. | [React and Node.js](https://github.com/QuinOG/net-study) |
+| [PC Deal Desk](https://www.quinog.dev/projects/pc-deal-desk/) | Compare cash by Friday with the eventual proceeds from selling a PC for parts. | [Python and JavaScript](https://github.com/QuinOG/eBayArbitrage) |
+| [ClickAway](https://www.quinog.dev/projects/clickaway) | See how I handled round timing and connected game results to player accounts on a team project. | [React and PostgreSQL](https://github.com/QuinOG/ClickAway) |
+
 <br />
 
 <div align="center">
