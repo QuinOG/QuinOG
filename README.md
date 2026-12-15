@@ -11,8 +11,13 @@
   <a href="https://linkedin.com/in/quinlan-davis-783065268/">
     <img src="https://img.shields.io/badge/LinkedIn-Quinlan_Davis-0b1020?style=flat-square&labelColor=050814&color=1e293b" alt="LinkedIn" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=QuinOG&style=flat-square&color=1e293b&label=Views" alt="Profile views" />
 </div>
+
+I’m a shop supervisor in Gainesville, Florida, studying IT security at Santa Fe College. At work I use inventory counts to figure out how many units we can build. Outside the shop I write Python and JavaScript tools for hardware buyers and build interactive networking exercises.
+
+- [PC Deal Desk](https://github.com/QuinOG/eBayArbitrage) checks used PC listings, tracks parts and calculates how much I can offer after costs.
+- [NetQuest](https://github.com/QuinOG/net-study) lets learners practice subnetting, firewall rules and network diagnostics in eight browser games.
+- [ClickAway](https://www.quinog.dev/projects/clickaway) is a team game project. I built most of the frontend and later added database integration tests.
 
 <br />
 
