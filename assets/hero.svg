@@ -50,10 +50,10 @@
 
     <!-- Editorial typography -->
     <text x="44" y="78" class="sans" font-size="38" font-weight="700" letter-spacing="-0.9" fill="#f8fafc">Quinlan Davis</text>
-    <text x="44" y="112" class="sans" font-size="15" font-weight="400" fill="#94a3b8">Full-stack developer building web apps, browser games, and Python tools.</text>
+    <text x="44" y="112" class="sans" font-size="15" font-weight="400" fill="#94a3b8">Shop supervisor building software for operations and PC hardware buyers.</text>
 
     <!-- Quiet right-aligned domain -->
-    <text x="806" y="112" text-anchor="end" class="mono" font-size="12.5" letter-spacing="0.4" fill="#a78bfa">quin.dev</text>
+    <text x="806" y="112" text-anchor="end" class="mono" font-size="12.5" letter-spacing="0.4" fill="#a78bfa">quinog.dev</text>
 
     <rect x="0.5" y="0.5" width="849" height="167" rx="13.5" stroke="#ffffff" stroke-opacity="0.09" />
   </g>
